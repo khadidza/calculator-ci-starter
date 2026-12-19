@@ -9,7 +9,7 @@ class Calculator:
 
     def multiply(self, a: float, b: float) -> float:
         """Возвращает произведение двух чисел."""
-        return a * b
+        return a * a
 
     def divide(self, a: float, b: float) -> float:
         """Возвращает частное от деления a на b.
